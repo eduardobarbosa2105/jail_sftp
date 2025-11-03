@@ -3,8 +3,7 @@
 # Script: criar_usuario_jail.sh
 # Objetivo: Criar um usuário SFTP enjaulado (chroot jail) dentro de /var/coleta/<contrato>
 # O usuário terá acesso apenas ao diretório /uploads com permissão de escrita.
-# Autor: Inteligix
-# Data: 2025-10-14
+# Autor: Eduardo Ribeiro
 #
 
 # === Entrada de dados ===
